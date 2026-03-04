@@ -65,3 +65,8 @@ yarn-error.log*
 
 # RSpec
 /backend/.rspec_status
+
+# Lock files (generated automatically by package managers)
+/backend/Gemfile.lock
+/frontend/package-lock.json
+/frontend/yarn.lock
